@@ -2,11 +2,10 @@
 - title: About
   children:
     - { title: Who We Are, url: /who-we-are }
-    - { title: Board of Directors, mc: /board-of-directors }
-    - { title: Committees, mc: /committees }
-    - { title: Current Members, mc: /current-members }
-    - { title: President's Award, mc: /presidents-award }
-    - { title: Newsletter, mc: /newsletter }
+    - { title: Board of Directors, url: /board-of-directors }
+    - { title: Committees, url: /committees }
+    - { title: Current Members, url: /current-members }
+    - { title: President's Award, url: /presidents-award }
     - { title: TRMA Canada, href: "https://www.trmacanada.com/" }
 - title: Membership
   children:
@@ -16,14 +15,15 @@
   children:
     - { title: Austin 2027 Spring Conference, url: /austin-tx-spring-2027-conference }
     - { title: Austin Agenda, url: /2027-spring-conference-agenda }
-    - { title: Webinars, mc: /webinars-2 }
-    - { title: Past Conferences, mc: /past-events }
-- title: Member Resources
+    - { title: Denver 2026 Recap, url: /2026-fall-conference }
+    - { title: Past Conferences, url: /past-events }
+    - { title: Webinars, url: /webinars-2 }
+- title: Resources
   children:
-    - { title: Benchmarking, mc: /benchmarking }
-    - { title: Library, mc: /library }
-    - { title: Member Directory, mc: /member-directory1 }
-    - { title: Company Directory, mc: /company-directory }
+    - { title: Benchmarking, url: /benchmarking }
+    - { title: Library (members), mc: /library }
+    - { title: Newsletter (members), mc: /newsletter }
+    - { title: Member Directory (members), mc: /member-directory1 }
     - { title: Members Only Area, mc: /members-only-area }
 - title: Contact
-  mc: /contact-us
+  url: /contact-us

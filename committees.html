@@ -1,0 +1,30 @@
+---
+layout: default
+title: Committees
+description: TRMA's seven member-driven committees and how to join one.
+permalink: /committees
+---
+<section class="page-head"><div class="head-photo" style="background-image:url({{ '/assets/img/conferences/San-Diego-2026/02.jpg' | relative_url }})"></div><div class="wrap">
+  <h1>Committees</h1>
+  <p class="lead">Seven member-driven groups shape the direction of the association. Each one meets regularly to move a specific area forward.</p>
+</div></section>
+<section class="section"><div class="wrap">
+  <div class="committees">
+    {% for c in site.data.committees %}
+    <article>
+      <h2>{{ c.name }}</h2>
+      {% if c.meets %}<p class="meets">{{ c.meets }}</p>{% endif %}
+      <p>{{ c.about }}</p>
+      <details><summary>What chairs and members do</summary>
+        <h3>Chair</h3><ul>{% for d in c.chair %}<li>{{ d }}</li>{% endfor %}</ul>
+        <h3>Members</h3><ul>{% for d in c.member %}<li>{{ d }}</li>{% endfor %}</ul>
+      </details>
+    </article>
+    {% endfor %}
+    <article class="committee-cta">
+      <h2>Join a committee</h2>
+      <p>It's the quickest way to get to know other members. Tell us which one interests you.</p>
+      <a class="btn btn-gold" href="mailto:{{ site.events_email }}?subject=TRMA%20Committee%20Interest">Email us to join</a>
+    </article>
+  </div>
+</div></section>

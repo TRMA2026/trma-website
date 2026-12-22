@@ -4,22 +4,23 @@ layout: default
 {% assign austin = '/austin-tx-spring-2027-conference' | relative_url %}
 {% assign join = '/membership-application' | relative_url %}
 <section class="hero">
-  <div class="wrap">
-    <h1>When the bill goes out every month, so does the risk.</h1>
-    <div class="hero-row">
+  <div class="hero-grid">
+    <div class="hero-text">
+      <h1>When the bill goes out every month, so does the risk.</h1>
       <p class="lead">{{ site.short_name }}, {{ site.full_name }}, brings together credit, fraud and collections leaders from companies that bill customers on recurring accounts.</p>
       <div class="btn-row">
-        <a class="btn btn-light" href="{{ join }}">Become a member</a>
+        <a class="btn btn-gold" href="{{ join }}">Become a member</a>
         <a class="btn btn-outline" href="{{ austin }}">See the Austin conference</a>
       </div>
     </div>
-    <figure class="year">
-      <ol class="year-strip" aria-hidden="true">
-        <li>Jan</li><li>Feb</li><li>Mar</li><li>Apr</li><li>May</li><li>Jun</li><li>Jul</li><li class="missed">Aug</li><li class="missed">Sep</li><li>Oct</li><li>Nov</li><li>Dec</li>
-      </ol>
-      <figcaption>One customer, twelve bills, two missed. What you do in August decides whether there is an October.</figcaption>
-    </figure>
+    <div class="hero-photos">{% include slideshow.html %}</div>
   </div>
+  <figure class="year wrap">
+    <ol class="year-strip" aria-hidden="true">
+      <li>Jan</li><li>Feb</li><li>Mar</li><li>Apr</li><li>May</li><li>Jun</li><li>Jul</li><li class="missed">Aug</li><li class="missed">Sep</li><li>Oct</li><li>Nov</li><li>Dec</li>
+    </ol>
+    <figcaption>One customer, twelve bills, two missed. What you do in August decides whether there is an October.</figcaption>
+  </figure>
 </section>
 
 <section class="section" id="industries">
@@ -29,7 +30,7 @@ layout: default
     <div class="picker">
       <div class="picker-tabs" role="tablist" aria-label="Industry">
         {% for i in site.data.industries.list %}
-        <button role="tab" id="tab-{{ i.id }}" aria-controls="panel-{{ i.id }}" aria-selected="{% if forloop.first %}true{% else %}false{% endif %}">{{ i.name }}</button>
+        <button role="tab" id="tab-{{ i.id }}" aria-controls="panel-{{ i.id }}" aria-selected="{% if forloop.first %}true{% else %}false{% endif %}"><svg viewBox="0 0 24 24" aria-hidden="true">{{ i.icon }}</svg>{{ i.name }}</button>
         {% endfor %}
       </div>
       {% for i in site.data.industries.list %}
@@ -46,40 +47,51 @@ layout: default
   </div>
 </section>
 
-<section class="section tint">
-  <div class="wrap split">
-    <div>
-      <h2>Credit City Limits: Austin, February 23–24</h2>
-      <p>Two days of education, peer roundtables and evening networking for credit, collections and risk professionals.</p>
+<section class="austin">
+  <a class="poster" href="{{ austin }}"><img src="{{ site.assets }}/2027Spring-Austin/TRMA2027AustinBanner-Southwest-3000x1000.png" alt="Credit City Limits, live from Austin, February 23–24, 2027" width="3000" height="1000" loading="lazy"></a>
+  <div class="wrap austin-body">
+    <div class="split split-top">
+      <div>
+        <h2>Two days in Austin this February</h2>
+        <p>Education, peer roundtables and evenings out for credit, collections and risk professionals.</p>
+        <div class="btn-row">
+          <a class="btn btn-gold" href="{{ site.mc }}/2027springconferencereg">Register for Austin</a>
+          <a class="btn btn-outline" href="{{ '/2027-spring-conference-agenda' | relative_url }}">View the agenda</a>
+        </div>
+      </div>
       <dl class="facts">
         <div><dt>When</dt><dd>Tuesday and Wednesday, February 23–24, 2027</dd></div>
         <div><dt>Where</dt><dd>Cambria Hotel Austin Downtown</dd></div>
         <div><dt>Rates</dt><dd>Voting Members $529, Business Affiliates $599</dd></div>
       </dl>
-      <div class="btn-row">
-        <a class="btn" href="{{ site.mc }}/2027springconferencereg">Register for Austin</a>
-        <a class="btn btn-line" href="{{ '/2027-spring-conference-agenda' | relative_url }}">View the agenda</a>
-      </div>
     </div>
-    <a class="banner" href="{{ austin }}"><img src="{{ site.assets }}/2027Spring-Austin/raineystreet.jpg" alt="Rainey Street in Austin at night, near the conference hotel" width="800" height="560" loading="lazy"></a>
+    <h3 class="speakers-head">Who you'll hear from</h3>
+    {% include speakers.html %}
+    <div class="sponsor-row">
+      <h3>Austin sponsors</h3>
+      {% include sponsors.html %}
+    </div>
   </div>
 </section>
 
 <section class="section">
   <div class="wrap">
     <h2>What members use TRMA for</h2>
-    <div class="uses">
+    <div class="uses uses-photo">
       <div>
+        <img src="{{ '/assets/img/conferences/San-Diego-2026/04.jpg' | relative_url }}" alt="Two speakers in conversation on stage" loading="lazy">
         <h3>Checking their numbers</h3>
         <p>Submit monthly write-off data and see how you compare. Results are aggregate only, and reports go out once at least eight companies take part.</p>
-        <p><a href="{{ site.mc }}/benchmarking">About benchmarking</a></p>
+        <p><a href="{{ '/benchmarking' | relative_url }}">About benchmarking</a></p>
       </div>
       <div>
+        <img src="{{ '/assets/img/conferences/San-Diego-2026/03.jpg' | relative_url }}" alt="Five members together at a beach reception in San Diego" loading="lazy">
         <h3>Calling someone who has been there</h3>
         <p>Spring and fall conferences, roundtables and seven working committees put you in touch with people who run the same kind of portfolio.</p>
-        <p><a href="{{ '/benefits' | relative_url }}">See member benefits</a></p>
+        <p><a href="{{ '/committees' | relative_url }}">Meet the committees</a></p>
       </div>
       <div>
+        <img src="{{ '/assets/img/conferences/San-Diego-2026/06.jpg' | relative_url }}" alt="Members listening to a speaker in a bright meeting room" loading="lazy">
         <h3>Keeping up with the rules</h3>
         <p>Regulatory updates, webinars and an on-demand library. New in the library: preparing for the NYC DCWP debt collection rules.</p>
         <p><a href="{{ site.mc }}/library?servId=10140">Watch the recording</a></p>
@@ -88,7 +100,15 @@ layout: default
   </div>
 </section>
 
-<section class="section navy">
+<section class="section tint">
+  <div class="wrap">
+    <h2>You'd be in good company</h2>
+    <ul class="names names-big">{% for m in site.data.members.voting %}<li>{{ m }}</li>{% endfor %}</ul>
+    <p class="after"><a href="{{ '/current-members' | relative_url }}">See all members and Business Affiliates</a></p>
+  </div>
+</section>
+
+<section class="section quotes" style="background-image:linear-gradient(90deg,rgba(13,31,60,.94) 35%,rgba(13,31,60,.55)),url({{ '/assets/img/conferences/San-Diego-2026/05.jpg' | relative_url }})">
   <div class="wrap">
     <blockquote class="quote-main">
       <p>We find value in the benchmarking data and the in-person conferences. TRMA is a great organization to help risk management professionals stay on top of the ever changing nature of the issues we are expected to handle every day.</p>
@@ -98,22 +118,6 @@ layout: default
       <p>The conversations and perspectives shared throughout the conference were insightful and energizing.</p>
       <footer>David Dean, Vice President Finance &amp; Risk Solutions, Dun &amp; Bradstreet</footer>
     </blockquote>
-  </div>
-</section>
-
-<section class="section">
-  <div class="wrap split split-top">
-    <div>
-      <h2>What happened in Denver</h2>
-      <p>The 2026 Fall Conference ran twelve education sessions on fraud prevention, AI in risk management, B2B credit and collections strategy. Tracy LaTourrette, "JackieO," opened day two with a talk on performing under pressure.</p>
-      <div class="btn-row">
-        <a class="btn btn-line" href="{{ site.assets }}/2026-Fall-Confernce/TRMA_2026_Denver_Conference_Recap.pdf">Read the recap (PDF)</a>
-      </div>
-    </div>
-    <div class="photos">
-      <img src="{{ site.assets }}/2026-Fall-Confernce/trma26-edu-1.jpg" alt="Attendees listening during an education session in Denver" width="800" height="500" loading="lazy">
-      <img src="{{ site.assets }}/2026-Fall-Confernce/trma26-edu-3.jpg" alt="Attendees standing during an interactive session in Denver" width="800" height="500" loading="lazy">
-    </div>
   </div>
 </section>
 

@@ -1,0 +1,43 @@
+---
+layout: default
+title: Denver 2026 Recap
+description: Recap, slides and sponsors from the TRMA 2026 Fall Conference in Denver.
+permalink: /2026-fall-conference
+---
+<section class="page-head"><div class="head-photo" style="background-image:url({{ '/assets/img/conferences/San-Diego-2026/02.jpg' | relative_url }})"></div><div class="wrap">
+  <h1>Denver, that's a wrap</h1>
+  <p class="lead">The 2026 Fall Conference, September 1–2 at Inverness Denver, A Hilton Golf &amp; Spa Resort.</p>
+</div></section>
+<section class="section"><div class="wrap split split-top">
+  <div>
+    <h2>Thank you for a great conference</h2>
+    <p>Two days in Denver, twelve education sessions, and a room full of credit professionals trading what actually works. From Tracy LaTourrette's keynote to the fraud, AI, and collections tracks, our thanks go to every speaker who shared their expertise and to every member who showed up ready to participate.</p>
+    <p>The conversations in the hallways, at lunch, and on the Aspen Terrace are what keep this association valuable year after year.</p>
+    <a class="btn" href="{{ site.assets }}/2026-Fall-Confernce/TRMA_2026_Denver_Conference_Recap.pdf">Read the recap newsletter (PDF)</a>
+  </div>
+  <div class="photos">
+    <img src="{{ site.assets }}/2026-Fall-Confernce/trma26-edu-1.jpg" alt="Attendees listening during a session" width="800" height="500">
+    <img src="{{ site.assets }}/2026-Fall-Confernce/trma26-edu-2.jpg" alt="Two attendees following a presentation" width="800" height="500">
+    <img src="{{ site.assets }}/2026-Fall-Confernce/trma26-edu-3.jpg" alt="Attendees standing during an interactive session" width="800" height="500">
+    <img src="{{ site.assets }}/2026-Fall-Confernce/trma26-edu-4.jpg" alt="A full session room" width="800" height="500">
+  </div>
+</div></section>
+<section class="section tint"><div class="wrap prose">
+  <h2>Session slides</h2>
+  <h3>AI Agents in Risk Management: Safe Deployment and Real-World Use Cases</h3>
+  <p>Patrick Cadic and Abby Hogan, Fairplay AI. John Sun, Spring Labs. Delicia Reynolds Hand, Consumer Reports.</p>
+  <p>Where agents are delivering value across fraud, KYC, underwriting, servicing and collections, how to deploy them safely, and what governance looks like in practice.</p>
+  <p><a href="{{ site.assets }}/2026-Fall-Confernce/Post/Fairplay%20AI%20-%20AI%20Agents%20in%20Risk%20Management.pdf">Download the slides (PDF)</a></p>
+  <p>Shared with permission of the presenters. Please do not redistribute outside your organization.</p>
+</div></section>
+{% assign d = site.data.sponsors_denver_2026 %}
+<section class="section"><div class="wrap">
+  <h2>Conference sponsors</h2>
+  <div class="logos">{% for s in d.main %}<figure><img src="{{ site.assets }}/{{ d.folder }}/{{ s.logo }}" alt="{{ s.name }}" loading="lazy"><figcaption>{{ s.for }}</figcaption></figure>{% endfor %}</div>
+  <h2 class="after">After Dark sponsors</h2>
+  <div class="logos logos-small">{% for s in d.after_dark %}<figure><img src="{{ site.assets }}/{{ d.folder }}/{{ s.logo }}" alt="{{ s.name }}" loading="lazy"></figure>{% endfor %}</div>
+</div></section>
+<section class="section tint"><div class="wrap split">
+  <img class="badges" src="{{ site.assets }}/2026-Fall-Confernce/Post/ChuckBadges.jpg" alt="Recycled badge holders collected at the end of the conference" loading="lazy">
+  <div><h2>To everyone who recycled their badge</h2><p>It is a small thing. It is also the kind of small thing that says a lot about this group. Those holders will be back on lanyards in 2027.</p><p>Your association treasurer thanks you too.</p></div>
+</div></section>

@@ -1,0 +1,5 @@
+<ul class="speakers">
+  {% for s in site.data.speakers %}
+  <li><img src="{{ '/assets/img/speakers/' | append: s.photo | relative_url }}" alt="" width="240" height="240" loading="lazy"><strong>{{ s.name }}</strong><span>{{ s.org }}</span></li>
+  {% endfor %}
+</ul>

@@ -21,6 +21,47 @@
   });
   document.addEventListener('click', closeMenus);
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape') closeMenus(); });
+  // Conference photo slideshow
+  all('.slides').forEach(function (box) {
+    var stage = box.querySelector('.slides-stage'), slides = all('.slide', stage);
+    if (slides.length < 2) return;
+    // Keep the first photo first, mix the rest so events alternate
+    for (var i = slides.length - 1; i > 1; i--) {
+      var j = 1 + Math.floor(Math.random() * i), t = slides[i];
+      slides[i] = slides[j]; slides[j] = t;
+    }
+    var at = 0, hover = false;
+    var paused = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var pauseBtn = box.querySelector('[data-pause]');
+    function load(n) { var im = slides[(n + slides.length) % slides.length].querySelector('img'); im.loading = 'eager'; }
+    function show(n) {
+      slides[at].classList.remove('on');
+      at = (n + slides.length) % slides.length;
+      slides[at].classList.add('on');
+      load(at + 1);
+    }
+    function mark() {
+      box.classList.toggle('paused', paused);
+      pauseBtn.setAttribute('aria-label', paused ? 'Play slideshow' : 'Pause slideshow');
+    }
+    pauseBtn.addEventListener('click', function () { paused = !paused; mark(); });
+    all('[data-go]', box).forEach(function (b) {
+      b.addEventListener('click', function () { show(at + Number(b.dataset.go)); paused = true; mark(); });
+    });
+    box.addEventListener('mouseenter', function () { hover = true; });
+    box.addEventListener('mouseleave', function () { hover = false; });
+    // Skip a photo that fails to load
+    slides.forEach(function (s) {
+      s.querySelector('img').addEventListener('error', function () {
+        var k = slides.indexOf(s);
+        if (k < 0 || slides.length < 2) return;
+        if (k === at) show(at + 1);
+        var cur = slides[at]; slides.splice(k, 1); at = slides.indexOf(cur);
+      });
+    });
+    load(1); mark(); box.classList.add('ready');
+    setInterval(function () { if (!paused && !hover && !document.hidden) show(at + 1); }, 5000);
+  });
   // Industry picker (without JavaScript every industry simply shows in full)
   var picker = document.querySelector('.picker');
   if (!picker) return;

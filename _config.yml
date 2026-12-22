@@ -6,6 +6,9 @@
 short_name: TRMA
 full_name: The Recurring-Revenue Management Association
 tagline: Credit. Fraud. Collections.
+# Current TRMA logo (file in MemberClicks assets). Only the blue TRMA letters show;
+# the old full name in the picture is cropped off. Delete this line to use plain text.
+logo: site/logo.png
 legal_name: "Telecommunications Risk Management Association, Inc."
 description: >-
   TRMA brings together credit, fraud and collections leaders from companies

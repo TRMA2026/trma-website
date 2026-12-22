@@ -1,0 +1,14 @@
+# Board of Directors. photo = file in MemberClicks assets; leave it out to show initials.
+- { name: Daniel Thebus, role: President, title: "Head of Finance, Credit, and Collections, Billing & Credit", org: "Dish Network | EchoStar", photo: images/BODprofilephotos/DanThebus.jpg }
+- { name: Brian Newcomb, role: Vice President, title: "Director – Credit Policy and Strategy", org: "AT&T", photo: Headshot1.jpg }
+- { name: "John Craven, Sr.", role: Treasurer, title: Enterprise Director Receivables Management, org: Charter Communications (Spectrum), photo: images/BODprofilephotos/JohnCraven.jpg }
+- { name: Shrimanth R. Adla, role: Board Secretary, title: Senior Director-Credit Risk, org: Comcast Cable Communications, photo: images/BODprofilephotos/SRA%20headshot.JPG }
+- { name: Bryan A. Angus, role: Director, title: "Vendor Manager, Field Collections / Agency Recovery", org: Charter Communications (Spectrum), photo: images/BODprofilephotos/BryanAngus.jpg }
+- { name: Dan Francia, role: Director, title: "Senior Director – Credit Policy & Strategy", org: Verizon, initials: DF }
+- { name: Leslie Lagan, role: Director, title: "Sr Director, Fraud", org: T-Mobile, photo: images/BODprofilephotos/Leslie%20color%20002.jpg }
+- { name: Carla McGaha, role: Director, title: Sr Director Credit & Collections, org: DirecTV, photo: images/BODprofilephotos/Carla%20M.jpg }
+- { name: Sarah Peleshok, role: Director, title: "Manager, Agency Performance & Relations", org: Rogers Communications (TRMA Canada), photo: images/BODprofilephotos/Sarah%20Peleshok.png }
+- { name: Julio Perdomo, role: Director, title: Credit Supplier Relationship Manager, photo: images/BODprofilephotos/JulioPerdomo.jpg }
+- { name: Ryan Spillman, role: Director, title: Independent Advisor, photo: images/BODprofilephotos/RyanSpillman.jpg }
+# Liaison to the Board (not a director). Shown in its own section below the directors.
+- { name: "Gordon C. Beck, III", role: Business Affiliate Liaison, liaison: true, title: Executive Vice President, org: Valor Intelligent Processing, photo: images/BODprofilephotos/GordonBeckIII.png }

@@ -11,6 +11,12 @@ Open `_config.yml` and edit `short_name`, `full_name` and `tagline`. Every page 
 | Menu | `_data/nav.yml` |
 | Industries on the home page | `_data/industries.yml` |
 | Austin agenda | `_data/agenda_2027_spring.yml` |
+| Slideshow photos | add images to a folder named City-Year in `assets/img/conferences/`, such as `Atlanta-2025`. They appear by themselves, captioned with the folder name. |
+| Board of Directors | `_data/board.yml` |
+| Member companies | `_data/members.yml` |
+| Committees | `_data/committees.yml` |
+| Austin speakers | `_data/speakers.yml` |
+| Sponsors | `_data/sponsors.yml` |
 | Colors | the first lines of `assets/css/site.css` |
 
 ## Preview

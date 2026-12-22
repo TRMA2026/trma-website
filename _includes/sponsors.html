@@ -1,0 +1,5 @@
+<div class="sponsors">
+  {% for s in site.data.sponsors %}
+  <figure><img src="{{ site.assets }}/{{ s.logo }}" alt="{{ s.name }}"><figcaption>{{ s.for }}</figcaption></figure>
+  {% endfor %}
+</div>

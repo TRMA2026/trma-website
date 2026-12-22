@@ -1,7 +1,7 @@
 <header class="site-header">
   <div class="wrap header-row">
     <a class="brand" href="{{ '/' | relative_url }}">
-      <span class="brand-mark">{{ site.short_name }}</span>
+      {% if site.logo %}<span class="brand-logo" role="img" aria-label="{{ site.short_name }}" style="background-image:url({{ site.assets }}/{{ site.logo }})"></span>{% else %}<span class="brand-mark">{{ site.short_name }}</span>{% endif %}
       <span class="brand-name">{{ site.full_name }}</span>
     </a>
     <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>

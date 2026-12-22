@@ -11,7 +11,7 @@
       {% if s.type %}<p class="slot-type">{{ s.type }}</p>{% endif %}
       {% if s.who %}{% for w in s.who %}<p>{{ w }}</p>{% endfor %}{% endif %}
       {% if s.detail %}<p>{{ s.detail }}</p>{% endif %}
-      {% if s.sponsor %}<p>Sponsored by {{ s.sponsor }}</p>{% endif %}
+      {% if s.sponsor %}<p class="slot-sponsor">Sponsored by {% for sp in site.data.sponsors %}{% if sp.name == s.sponsor %}<img src="{{ site.assets }}/{{ sp.logo }}" alt="{{ sp.name }}">{% endif %}{% endfor %}</p>{% endif %}
       {% if s.tracks %}
       <div class="tracks">
         {% for t in s.tracks %}

@@ -1,0 +1,34 @@
+---
+layout: default
+title: Board of Directors
+description: The TRMA Board of Directors.
+permalink: /board-of-directors
+---
+<section class="page-head"><div class="head-photo" style="background-image:url({{ '/assets/img/conferences/San-Diego-2026/04.jpg' | relative_url }})"></div><div class="wrap">
+  <h1>Board of Directors</h1>
+  <p class="lead">Our directors come from the Voting Member community. A liaison brings the Business Affiliate perspective to the Board.</p>
+</div></section>
+<section class="section"><div class="wrap">
+  <ul class="people">
+    {% for p in site.data.board %}{% unless p.liaison %}
+    <li>
+      {% if p.photo %}<img src="{{ site.assets }}/{{ p.photo }}" alt="{{ p.name }}" loading="lazy">{% else %}<div class="initials" aria-hidden="true">{{ p.initials }}</div>{% endif %}
+      <h2>{{ p.name }}</h2>
+      <p class="role{% if p.role != 'Director' %} officer{% endif %}">{{ p.role }}</p>
+      <p>{{ p.title }}{% if p.org %}<br><strong>{{ p.org }}</strong>{% endif %}</p>
+    </li>
+    {% endunless %}{% endfor %}
+  </ul>
+  <h2 class="after">Liaison to the Board</h2>
+  <ul class="people people-liaison">
+    {% for p in site.data.board %}{% if p.liaison %}
+    <li>
+      {% if p.photo %}<img src="{{ site.assets }}/{{ p.photo }}" alt="{{ p.name }}" loading="lazy">{% else %}<div class="initials" aria-hidden="true">{{ p.initials }}</div>{% endif %}
+      <h2>{{ p.name }}</h2>
+      <p class="role{% if p.role != 'Director' %} officer{% endif %}">{{ p.role }}</p>
+      <p>{{ p.title }}{% if p.org %}<br><strong>{{ p.org }}</strong>{% endif %}</p>
+    </li>
+    {% endif %}{% endfor %}
+  </ul>
+</div></section>
+{% include join.html %}

@@ -1,0 +1,34 @@
+- name: Artificial Intelligence
+  about: Helps members understand and put to work the AI tools reshaping credit, collections and risk management. The committee tracks emerging applications, shares use cases and lessons learned, and considers the risk, compliance and data-privacy questions that come with adoption.
+  chair: [Sets meeting dates and times, Coordinates with the management company to share findings with the membership, Identifies AI topics and expert speakers for programming]
+  member: [Attends meetings and contributes to discussions on AI tools and trends, Shares use cases and lessons learned from their own organization, Helps develop best practices and educational content, Helps identify speakers for conferences and webinars]
+- name: Benchmarking
+  meets: Meets quarterly
+  about: Oversees TRMA's benchmarking program, hosted and managed directly through the association. The committee sets the schedule and content of surveys and works to get enough participation to produce a meaningful report.
+  chair: [Sets meeting dates and times, Coordinates with the management company to distribute surveys on schedule, Encourages voting member companies to participate, Keeps the committee focused on participation thresholds and report readiness]
+  member: [Contributes to decisions on survey content and timing, Provides input on metrics that reflect current industry needs, Advocates within their own company for survey participation, Supports reaching the participation needed for a valid report]
+- name: Business Affiliate Advisory Board
+  meets: "Meets monthly, open to Business Affiliates only"
+  about: The voice of TRMA's Business Affiliate members. The BAAB provides strategic direction, drives educational initiatives and makes sure affiliate perspectives are represented within the association.
+  chair: [Sets monthly meeting dates and times, Coordinates with the management company to advance the committee's initiatives, Communicates Business Affiliate perspectives to the board, Drives the committee's educational and membership direction]
+  member: [Attends monthly meetings consistently, Contributes to discussions on membership direction and education, Serves as a representative voice for Business Affiliates, Takes ownership of action items between meetings]
+- name: Communications
+  meets: Meets monthly
+  about: Manages and strengthens how TRMA connects with its members. The committee sets the cadence for association emails, leads the bi-annual newsletter and helps other committees share updates.
+  chair: [Sets monthly meeting dates and times, Guides content planning and email cadence, Sees that cross-committee requests are handled promptly]
+  member: [Attends monthly meetings consistently, Contributes to member emails and the newsletter, Stays informed on trends in association communications, Serves as a resource for other committees]
+- name: Membership
+  meets: Meets monthly
+  about: The front door of TRMA. The committee reviews prospective members, drives recruitment and works with the management company to reach out to prospects.
+  chair: [Sets the agenda for each monthly meeting, Translates discussions into clear action items, Coordinates outreach and prospect follow-up, Monitors membership growth goals and reports to the board]
+  member: [Attends monthly meetings consistently, Takes ownership of assigned action items, Participates in outreach to prospective members, Serves as a TRMA ambassador within their network]
+- name: Program
+  meets: Meets monthly
+  about: Designs conference content and year-round programming. The committee sets the agenda, selects speakers, develops networking events and identifies webinars. Members work with speakers to keep content on topic and not sales-oriented.
+  chair: [Sets meeting dates and times, Coordinates with the management company on the programming vision, Keeps the committee aligned on conference timelines, Sees that speaker liaison assignments are done ahead of each event]
+  member: [Attends monthly meetings consistently, Contributes to agenda-setting and speaker selection, Takes ownership of speaker liaison assignments, Suggests webinar topics and helps evaluate presenters]
+- name: Regulatory
+  meets: Meets monthly
+  about: Monitors legislative and regulatory developments that affect credit and risk management. The committee tracks local and federal changes, with a focus on consumer protection issues that could create liability for member companies.
+  chair: [Sets monthly meeting dates and times, Coordinates with the management company to create educational opportunities, Communicates relevant regulatory changes to the membership, Connects findings to conference and webinar programming]
+  member: [Attends monthly meetings consistently, Brings relevant regulatory updates to the group, Helps identify and vet expert speakers, Flags changes with potential impact on member companies]

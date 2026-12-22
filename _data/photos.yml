@@ -1,0 +1,7 @@
+# Conference photos that live in MemberClicks assets.
+# Photos inside this site need no entry here. Just add them to a folder named City-Year in
+# assets/img/conferences/ (for example Atlanta-2025) and they join the slideshow by themselves.
+- { event: Denver 2026, src: 2026-Fall-Confernce/trma26-edu-4.jpg }
+- { event: Denver 2026, src: 2026-Fall-Confernce/trma26-edu-3.jpg }
+- { event: Denver 2026, src: 2026-Fall-Confernce/trma26-edu-2.jpg }
+- { event: Denver 2026, src: 2026-Fall-Confernce/trma26-edu-1.jpg }

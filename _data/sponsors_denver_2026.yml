@@ -1,0 +1,28 @@
+folder: 2026-Fall-Confernce
+main:
+  - { name: Equifax, logo: Equifax_red_rgb_LR%20-%202.png, for: Wednesday breakfast }
+  - { name: FICO, logo: FICO%20logo_RGB_Blue-100.jpg, for: Wednesday reception and door prizes }
+  - { name: Halsted Financial Services, logo: Halsted%20Logo.jpg, for: Registration table }
+  - { name: NeuAnalytics, logo: NeuAnalyticsLogo.png, for: Tuesday afternoon break }
+  - { name: Provenir, logo: provenir.png, for: Wednesday afternoon break }
+  - { name: SentiLink, logo: Sentilink%20Logo.png, for: Lunch }
+  - { name: TransUnion, logo: TULogo-black-bluestamp-CMYK-319x319.png, for: Wednesday morning coffee break }
+after_dark:
+  - { name: ACI Worldwide, logo: ACIWorldwide.png }
+  - { name: Bectran, logo: bectran%20logo.png }
+  - { name: CBE Companies, logo: CBE%20Companies.png }
+  - { name: FICO, logo: FICO%20logo_RGB_Blue-100.jpg }
+  - { name: Halsted Financial Services, logo: Halsted%20Logo.jpg }
+  - { name: Harris & Harris, logo: Harris%20and%20Harris.png }
+  - { name: Incode, logo: incode.jpg }
+  - { name: InDebted, logo: Indebted%20Logo.png }
+  - { name: LexisNexis, logo: LexisNexisLogo.png }
+  - { name: Moody's, logo: Moodys%20logo.jpg }
+  - { name: RevSpring, logo: RevSpringLogo.png }
+  - { name: RNN Group, logo: RNN%20Group.png }
+  - { name: SentiLink, logo: Sentilink%20Logo.png }
+  - { name: Sequium, logo: Sequium_Logo.png }
+  - { name: Sunrise, logo: SUNRISE%20FAMILY%20LOGO.JPG }
+  - { name: TransUnion, logo: TULogo-black-bluestamp-CMYK-319x319.png }
+  - { name: TrueAccord, logo: TrueAccord.png }
+  - { name: Valor Intelligent Processing, logo: ValorIntelligentProcessingLogo.png }

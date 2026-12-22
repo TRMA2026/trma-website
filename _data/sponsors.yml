@@ -1,0 +1,8 @@
+# Austin 2027 sponsors. Used on the home page, the Austin page and the agenda.
+#   logo = file in MemberClicks assets.  "name" must match "sponsor" in the agenda file.
+- name: Provenir
+  logo: 2027Spring-Austin/provenir.png
+  for: Tuesday afternoon breaks
+- name: TransUnion
+  logo: 2027Spring-Austin/TransUnionlogo.png
+  for: Wednesday coffee breaks

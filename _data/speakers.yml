@@ -1,0 +1,17 @@
+# Austin 2027 speakers. photo = file in assets/img/speakers/
+- { name: Claire Stewart, org: TransUnion, photo: claire-stewart.jpg }
+- { name: John McNamara, org: Avtal, photo: john-mcnamara.jpg }
+- { name: LF Segura, org: Incode, photo: lf-segura.jpg }
+- { name: Amy Penn, org: Equifax, photo: amy-penn.jpg }
+- { name: Andy Buechner, org: Experian, photo: andy-buechner.jpg }
+- { name: Adam Guy, org: TransUnion, photo: adam-guy.jpg }
+- { name: Manuel Plasencia, org: TransUnion, photo: manuel-plasencia.jpg }
+- { name: Dominic Biegel, org: Bectran, photo: dominic-biegel.jpg }
+- { name: Gordon Beck III, org: Valor Intelligent Processing, photo: gordon-beck-iii.jpg }
+- { name: Dave Thoms, org: Kredos AI, photo: dave-thoms.jpg }
+- { name: Peter Ghiselli, org: Equifax, photo: peter-ghiselli.jpg }
+- { name: Burt Helm, org: SentiLink, photo: burt-helm.jpg }
+- { name: Alicia Perry, org: LexisNexis Risk Solutions, photo: alicia-perry.jpg }
+- { name: Cheria Poole, org: LexisNexis Risk Solutions, photo: cheria-poole.jpg }
+- { name: Mike Pecen, org: Equifax, photo: mike-pecen.jpg }
+- { name: Taylor Goldaper, org: Mastercard Open Finance, photo: taylor-goldaper.jpg }

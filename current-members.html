@@ -1,0 +1,22 @@
+---
+layout: default
+title: Current Members
+description: Companies that belong to TRMA.
+permalink: /current-members
+---
+<section class="page-head"><div class="head-photo" style="background-image:url({{ '/assets/img/conferences/San-Diego-2026/05.jpg' | relative_url }})"></div><div class="wrap">
+  <h1>Current members</h1>
+  <p class="lead">The companies that set the agenda, share their numbers and show up for each other.</p>
+</div></section>
+<section class="section"><div class="wrap">
+  <h2>Voting Members</h2>
+  <p>Companies that extend credit to consumers or businesses.</p>
+  <ul class="names names-big">{% for m in site.data.members.voting %}<li>{{ m }}</li>{% endfor %}</ul>
+</div></section>
+<section class="section tint"><div class="wrap">
+  <h2>Business Affiliates</h2>
+  <p>Companies that help Voting Members manage credit, collections and fraud.</p>
+  <ul class="names">{% for m in site.data.members.affiliates %}<li>{{ m }}</li>{% endfor %}</ul>
+  <p class="after"><a href="{{ site.mc }}/company-directory">Company directory (member login)</a></p>
+</div></section>
+<section class="section"><div class="wrap join"><div><h2>Add your company</h2><p>See which category fits and how to apply.</p></div><a class="btn" href="{{ '/membership-application' | relative_url }}">See how to join</a></div></section>
