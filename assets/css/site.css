@@ -212,7 +212,7 @@ blockquote { margin: 0; } blockquote p { max-width: 40em; }
 .tracks { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; margin-top: 14px; }
 .track { border-left: 3px solid var(--blue); padding-left: 18px; } .track-label { font-weight: 650; } .track-item + .track-item { margin-top: 18px; }
 
-.slot .slot-sponsor { display: flex; align-items: center; gap: 12px; margin-top: 6px; } .slot-sponsor img { height: 26px; width: auto; }
+.slot .slot-sponsor { display: flex; align-items: center; gap: 12px; margin-top: 6px; } .slot-sponsor img { height: 26px; width: auto; mix-blend-mode: multiply; }
 
 /* Footer */
 .site-footer { background: var(--deep); color: #c3d1df; padding-top: 56px; }
