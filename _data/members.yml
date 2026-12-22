@@ -1,3 +1,39 @@
-# Member companies. Add or remove a line; the home page and Current Members page both update.
+# Member companies. Add or remove a line; the site updates itself.
+# Affiliates:  file = logo in assets/img/members/   OR   logo = logo in MemberClicks assets
+#              dark: true = the logo is white, so show it on navy.  No logo? Just give the name.
 voting: ["AT&T", Cable One, Charter Communications (Spectrum), Comcast Cable Communications, DirecTV, DISH Network, Frontier Communications, Mediacom Communications Corporation, Optimum, SHENTEL, T-Mobile, TRMA Canada, Verizon]
-affiliates: [ACI Worldwide, Bectran, Bill Gosling Outsourcing, C & R Software, CBE Companies, Complete Recovery, Credence Global Solutions, CreditSafe, "Credit Control, LLC", DCM Services, Dun & Bradstreet, Equifax, Experian, FairPlay, FICO, Harris & Harris, I.C. System, Incode, Indebted, "Jefferson Capital Systems, LLC", LexisNexis Risk Solutions, NeuAnalytics, Provenir, Radius Global Solutions, "RevSpring, Inc.", S&P Global Market Intelligence, Sequium Asset Solutions, SentiLink, Sunrise Credit Services, TransUnion LLC, TrueAccord, Valor Intelligent Processing LLC]
+affiliates:
+  - { name: "ACI Worldwide", logo: "2026-Fall-Confernce/ACIWorldwide.png" }
+  - { name: "Bectran", logo: "2026-Fall-Confernce/bectran%20logo.png" }
+  - { name: "Bill Gosling Outsourcing", file: bill-gosling.webp }
+  - { name: "C & R Software", logo: "CRSoftware_Lockup_2C.png" }
+  - { name: "CBE Companies", logo: "2026-Fall-Confernce/CBE%20Companies.png" }
+  - { name: "Complete Recovery", logo: "Complete_Recovery_Logo_Main.png" }
+  - { name: "Convoke", file: convoke.webp }
+  - { name: "Credence Global Solutions", file: credence.webp }
+  - { name: "Credit Control Corporation", file: credit-control-corporation.webp }
+  - { name: "Credit Control, LLC", logo: "creditcontrol.png" }
+  - { name: "CreditSafe", file: creditsafe.webp }
+  - { name: "DCM Services", file: dcm-services.webp }
+  - { name: "Dun & Bradstreet", file: dun-bradstreet.webp }
+  - { name: "Equifax", logo: "2026-Fall-Confernce/Equifax_red_rgb_LR%20-%202.png" }
+  - { name: "Experian", logo: "2026-Spring-Conference/Experian.png" }
+  - { name: "FairPlay", file: fairplay.svg }
+  - { name: "FICO", logo: "2026-Fall-Confernce/FICO%20logo_RGB_Blue-100.jpg" }
+  - { name: "Harris & Harris", logo: "2026-Fall-Confernce/Harris%20and%20Harris.png" }
+  - { name: "I.C. System", logo: "I.C.%20System.png" }
+  - { name: "Incode", logo: "2026-Fall-Confernce/incode.jpg" }
+  - { name: "Indebted", logo: "2026-Fall-Confernce/Indebted%20Logo.png" }
+  - { name: "Jefferson Capital Systems, LLC", file: jefferson-capital.webp }
+  - { name: "LexisNexis Risk Solutions", logo: "2026-Fall-Confernce/LexisNexisLogo.png" }
+  - { name: "NeuAnalytics", logo: "2026-Fall-Confernce/NeuAnalyticsLogo.png" }
+  - { name: "Provenir", logo: "2026-Fall-Confernce/provenir.png" }
+  - { name: "Radius Global Solutions", file: radius.webp }
+  - { name: "RevSpring, Inc.", logo: "2026-Fall-Confernce/RevSpringLogo.png" }
+  - { name: "S&P Global Market Intelligence", file: sp-global.webp }
+  - { name: "Sequium Asset Solutions", logo: "2026-Fall-Confernce/Sequium_Logo.png" }
+  - { name: "SentiLink", logo: "2026-Fall-Confernce/Sentilink%20Logo.png" }
+  - { name: "Sunrise Credit Services", logo: "2026-Fall-Confernce/SUNRISE%20FAMILY%20LOGO.JPG" }
+  - { name: "TransUnion LLC", logo: "2027Spring-Austin/TransUnionlogo.png" }
+  - { name: "TrueAccord", logo: "2026-Fall-Confernce/TrueAccord.png" }
+  - { name: "Valor Intelligent Processing LLC", logo: "2026-Fall-Confernce/ValorIntelligentProcessingLogo.png" }

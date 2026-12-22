@@ -16,7 +16,11 @@ permalink: /current-members
 <section class="section tint"><div class="wrap">
   <h2>Business Affiliates</h2>
   <p>Companies that help Voting Members manage credit, collections and fraud.</p>
-  <ul class="names">{% for m in site.data.members.affiliates %}<li>{{ m }}</li>{% endfor %}</ul>
+  <ul class="member-logos">
+    {% for m in site.data.members.affiliates %}
+    <li><div class="tile{% if m.dark %} tile-dark{% endif %}">{% if m.file %}<img src="{{ '/assets/img/members/' | append: m.file | relative_url }}" alt="" loading="lazy">{% elsif m.logo %}<img src="{{ site.assets }}/{{ m.logo }}" alt="" loading="lazy">{% else %}<strong>{{ m.name }}</strong>{% endif %}</div><span>{{ m.name }}</span></li>
+    {% endfor %}
+  </ul>
   <p class="after"><a href="{{ site.mc }}/company-directory">Company directory (member login)</a></p>
 </div></section>
 <section class="section"><div class="wrap join"><div><h2>Add your company</h2><p>See which category fits and how to apply.</p></div><a class="btn" href="{{ '/membership-application' | relative_url }}">See how to join</a></div></section>

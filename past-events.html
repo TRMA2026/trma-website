@@ -21,6 +21,19 @@ permalink: /past-events
       <li><strong>Atlanta</strong><span>March 2023</span><a href="{{ site.mc }}/spring-2023-conference">Conference page</a></li>
     </ul>
   </div>
-  <div class="sticky">{% include slideshow.html %}</div>
+  <div class="sticky">{% include slideshow.html archive=true %}</div>
+</div></section>
+<section class="section tint"><div class="wrap">
+  <h2>Since 1997</h2>
+  <p class="lead">Different cities, same good company. A few moments from the early years.</p>
+  <ul class="early">
+    {% assign early = site.static_files | where_exp: "f", "f.path contains '/assets/img/early-years/'" | sort: "path" %}
+    {% for f in early %}
+    {% assign file = f.path | split: "/" | last | split: "." | first %}
+    {% assign year = file | slice: 0, 4 %}
+    {% assign city = file | slice: 5, 60 | replace: "-", " " %}
+    <li><img src="{{ f.path | relative_url }}" alt="TRMA members in {{ city }}, {{ year }}" loading="lazy"><strong>{{ year }}</strong> {{ city }}</li>
+    {% endfor %}
+  </ul>
 </div></section>
 <section class="section navy"><div class="wrap join"><div><h2>Next up: Austin, February 23–24</h2><p>Credit City Limits at the Cambria Hotel Austin Downtown.</p></div><a class="btn btn-gold" href="{{ '/austin-tx-spring-2027-conference' | relative_url }}">See the Austin conference</a></div></section>

@@ -1,4 +1,5 @@
-{% assign local = site.static_files | where_exp: "f", "f.path contains '/assets/img/conferences/'" | sort: "path" %}
+{% assign local = site.static_files | where_exp: "f", "f.path contains '/assets/img/conferences/'" | sort: "path" | reverse %}
+{% if include.archive %}{% assign older = site.static_files | where_exp: "f", "f.path contains '/assets/img/archive/'" | sort: "path" %}{% assign local = local | concat: older %}{% endif %}
 <div class="slides" role="group" aria-roledescription="slideshow" aria-label="Photos from past conferences">
   <div class="slides-stage">
     {% for f in local %}
