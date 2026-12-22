@@ -45,6 +45,11 @@ linkedin: https://www.linkedin.com/company/trma/
 google_verification: ""
 bing_verification: ""
 
+# MICROSOFT CLARITY (visitor heatmaps and session recordings). Paste the project ID
+# between the quotes to turn it on. Leave it empty and nothing loads. The footer
+# notice and the privacy policy section appear by themselves when it is on.
+clarity_id: "zx8mwgptev"
+
 # Picture shown when a page is shared on LinkedIn, Teams, email and so on
 share_image: /assets/img/share.jpg
 

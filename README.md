@@ -32,6 +32,8 @@ The repo and preview are public. While `draft: true`, the site shows a "Draft" b
 
 ## Search engines
 Each page's `seo_title` and `description` (top of its file) are what Google shows. `sitemap.xml` and `robots.txt` build themselves. When the next conference replaces Austin, update the `event:` lines at the top of its page.
+## Microsoft Clarity
+Paste the project ID into `clarity_id` in `_config.yml`. Leave it empty to turn Clarity off. Don't add Clarity to MemberClicks pages, which handle logins and payments.
 ## Launch day
 1. `_config.yml`: set `draft: false`, `url: "https://www.trmanet.org"`, `baseurl: ""`. Set `dba_filed: true` only if the assumed name is filed.
 2. MemberClicks must first switch its primary domain to trma.memberclicks.net, or forwarded pages will loop.
