@@ -1,0 +1,39 @@
+# TRMA public website, built with Jekyll on GitHub Pages (TRMA2026/trma-website)
+
+# ------------------------------------------------------------------
+# THE NAME. Change it here and every page, title and footer follows.
+# ------------------------------------------------------------------
+short_name: TRMA
+full_name: The Recurring-Revenue Management Association
+tagline: Credit. Fraud. Collections.
+legal_name: "Telecommunications Risk Management Association, Inc."
+description: >-
+  TRMA brings together credit, fraud and collections leaders from companies
+  that bill customers on recurring accounts. Founded in 1997.
+
+# draft: true  = shows the "Draft" bar and asks search engines not to list the site
+# draft: false = public launch
+draft: true
+
+# dba_filed: true once the assumed name is filed. The footer then says
+# "TRMA is an assumed name of [legal_name]".
+dba_filed: false
+
+# ------------------------------------------------------------------
+# ADDRESS. On launch day set url to "https://www.trmanet.org" and baseurl to ""
+# ------------------------------------------------------------------
+url: "https://trma2026.github.io"
+baseurl: "/trma-website"
+
+# MemberClicks back end (login, directories, library, forms, registration)
+mc: "https://trma.memberclicks.net"
+assets: "https://trma.memberclicks.net/assets"
+
+contact_email: info@trmanet.org
+events_email: tclark@trmanet.org
+phone: 972-536-0400
+address: 751 Plaza Blvd., Coppell, TX 75019
+linkedin: https://www.linkedin.com/company/trma/
+
+exclude:
+  - README.md

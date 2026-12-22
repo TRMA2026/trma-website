@@ -1,0 +1,32 @@
+# The industry picker on the home page. Add, remove or reword industries here.
+# Each industry needs one line for each of the four stages.
+stages: [Opening the account, Billing every month, When payment stops, After the account closes]
+list:
+  - name: Wireless and broadband
+    id: telecom
+    steps:
+      - Subscription fraud, synthetic identities and financed devices
+      - Credit limits, plan changes and account takeover
+      - Suspension, payment arrangements and saving the customer
+      - Unreturned equipment, final bills and agency placement
+  - name: Utilities
+    id: utilities
+    steps:
+      - Identity checks, deposits and prior balances
+      - Seasonal bills and usage billed after the fact
+      - Shutoff rules, hardship programs and payment plans
+      - Final bills and balances that follow a move
+  - name: Security and alarm
+    id: security
+    steps:
+      - Credit screening before equipment and installation go in
+      - Multi-year contracts and failed autopay
+      - Weighing service suspension against customer safety
+      - Early-termination balances and contract disputes
+  - name: Waste services
+    id: waste
+    steps:
+      - Commercial credit decisions and service deposits
+      - Route-based billing and extra charges
+      - Stopping pickup, container recovery and arrangements
+      - Small balances across a large number of accounts

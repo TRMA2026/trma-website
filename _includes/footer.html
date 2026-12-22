@@ -1,0 +1,30 @@
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <p class="footer-mark">{{ site.short_name }}</p>
+      <p class="footer-name">{{ site.full_name }}</p>
+      <p>{{ site.tagline }} Since 1997.</p>
+    </div>
+    <ul class="footer-links">
+      <li><a href="{{ '/who-we-are' | relative_url }}">Who We Are</a></li>
+      <li><a href="{{ '/benefits' | relative_url }}">Benefits</a></li>
+      <li><a href="{{ '/membership-application' | relative_url }}">How to Join</a></li>
+      <li><a href="{{ '/austin-tx-spring-2027-conference' | relative_url }}">Austin 2027</a></li>
+    </ul>
+    <ul class="footer-links">
+      <li><a href="{{ site.mc }}/login">Member login</a></li>
+      <li><a href="{{ site.mc }}/library">Library</a></li>
+      <li><a href="{{ site.mc }}/newsletter">Newsletter</a></li>
+      <li><a href="{{ site.linkedin }}" rel="noopener">LinkedIn</a></li>
+    </ul>
+    <address>
+      {{ site.address }}<br>
+      <a href="tel:+1{{ site.phone | remove: '-' }}">{{ site.phone }}</a><br>
+      <a href="mailto:{{ site.contact_email }}">{{ site.contact_email }}</a>
+    </address>
+  </div>
+  <div class="wrap footer-base">
+    <p>© {{ 'now' | date: '%Y' }} {{ site.legal_name }}{% if site.dba_filed %} {{ site.short_name }}, {{ site.full_name }}, is an assumed name of {{ site.legal_name }}{% endif %}</p>
+    <p><a href="{{ site.mc }}/privacy-policy">Privacy policy</a></p>
+  </div>
+</footer>

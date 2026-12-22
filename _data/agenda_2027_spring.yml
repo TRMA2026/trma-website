@@ -1,0 +1,72 @@
+# Austin 2027 agenda. Edit here; the agenda page updates itself.
+#   time / end, type, title, who (list), detail, break: true, sponsor, tracks
+note: "Preliminary agenda, subject to change. All times are Central."
+days:
+  - id: day1
+    date: "Tuesday, February 23"
+    slots:
+      - { time: "12:00 PM", end: "5:00 PM", title: "Registration open" }
+      - { time: "12:00 PM", end: "12:45 PM", type: "By invitation", title: "Newcomers Lunch", detail: "First-time attendees join the TRMA Board and Committee Chairs." }
+      - { time: "1:00 PM", end: "1:15 PM", type: "General session", title: "Opening Remarks", who: ["TRMA Board of Directors"] }
+      - { time: "1:15 PM", end: "2:00 PM", type: "General session", title: "Economic Update", who: ["Claire Stewart, TransUnion"] }
+      - { time: "2:00 PM", title: "Afternoon break", break: true, sponsor: "Provenir" }
+      - { time: "2:15 PM", end: "3:00 PM", type: "General session", title: "Regulatory Update", who: ["John McNamara, Avtal"] }
+      - { time: "3:00 PM", title: "Afternoon break", break: true, sponsor: "Provenir" }
+      - { time: "3:15 PM", end: "3:45 PM", type: "Networking", title: "Ice Breaker Networking Game" }
+      - time: "3:45 PM"
+        end: "5:00 PM"
+        type: "Concurrent sessions"
+        tracks:
+          - label: "Track A"
+            sessions:
+              - { time: "3:45 to 5:00", title: "Collections Best Practices Roundtable", detail: "Peer-led discussion" }
+          - label: "Track B"
+            sessions:
+              - { time: "3:45 to 4:15", title: "The Agentic Economy Runs on Human Identity", who: ["LF Segura, Incode Technologies, Inc."] }
+              - { time: "4:15 to 5:00", title: "Credit & Fraud Best Practices Roundtable", detail: "Continues the identity conversation with Incode" }
+      - { time: "5:30 PM", end: "8:30 PM", type: "Networking", title: "TRMA After Dark", detail: "An evening out in Austin with fellow attendees." }
+  - id: day2
+    date: "Wednesday, February 24"
+    slots:
+      - { time: "8:00 AM", end: "8:45 AM", title: "Breakfast" }
+      - { time: "8:45 AM", end: "9:45 AM", type: "Keynote", title: "Keynote Address", detail: "Speaker to be announced" }
+      - { time: "9:45 AM", title: "Morning coffee break", break: true, sponsor: "TransUnion" }
+      - { time: "10:00 AM", end: "10:45 AM", type: "Panel", title: "Fraud & Identity Panel", who: ["Amy Penn, Equifax", "Andy Buechner, Experian", "Adam Guy, TransUnion"], detail: "AI bots, behavioral signals, KYC and synthetic identity" }
+      - { time: "10:45 AM", title: "Morning coffee break", break: true, sponsor: "TransUnion" }
+      - time: "11:00 AM"
+        end: "11:45 AM"
+        type: "Concurrent sessions"
+        tracks:
+          - label: "Track A"
+            sessions:
+              - { title: "From Disconnection to Reconnection: Rethinking Telco Collections in a Digital-First Consumer World", who: ["Manuel Plasencia, TransUnion"] }
+          - label: "Track B"
+            sessions:
+              - { title: "Before the First Invoice & Every Day After: AI-Powered Fraud Prevention and Risk Monitoring", who: ["Dominic Biegel, Bectran, Inc."] }
+      - { time: "11:45 AM", end: "12:30 PM", title: "Lunch" }
+      - { time: "12:30 PM", end: "1:15 PM", type: "Panel", title: "Collections Panel", who: ["Gordon Beck III, Valor Intelligent Processing", "Dave Thoms, Kredos AI"] }
+      - { time: "1:15 PM", title: "Break", break: true }
+      - time: "1:30 PM"
+        end: "2:15 PM"
+        type: "Concurrent sessions"
+        tracks:
+          - label: "Track A"
+            sessions:
+              - { title: "The Shifting Payment Hierarchy: How Inflation and Debt Are Reshaping Telco Risk", who: ["Peter Ghiselli, Equifax"] }
+          - label: "Track B"
+            sessions:
+              - { title: "How Credit-Washing Scales: Inside the Booming Credit Repair Industry", who: ["Burt Helm, SentiLink"] }
+      - { time: "2:15 PM", title: "Break", break: true }
+      - time: "2:30 PM"
+        end: "3:15 PM"
+        type: "Concurrent sessions"
+        tracks:
+          - label: "Track A"
+            sessions:
+              - { title: "Beyond Traditional Verification: Navigating Thin Files and Evolving KYC Expectations", who: ["Alicia Perry and Cheria Poole, LexisNexis Risk Solutions"] }
+          - label: "Track B"
+            sessions:
+              - { title: "Beyond Credit Scores: Maximizing Growth with Cashflow Insights", who: ["Mike Pecen, Equifax", "Taylor Goldaper, Mastercard Open Finance"] }
+      - { time: "3:15 PM", end: "4:15 PM", type: "Panel", title: "AI Panel", who: ["TRMA AI Committee"] }
+      - { time: "4:15 PM", end: "6:00 PM", type: "Networking", title: "Cocktail Reception & Meet the Band", detail: "Prize drawings all evening." }
+      - { time: "6:30 PM", type: "Networking", title: "Hosted Dinners" }

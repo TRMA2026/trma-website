@@ -1,0 +1,22 @@
+---
+layout: default
+title: Page not found
+permalink: /404.html
+---
+<section class="section"><div class="wrap prose" id="nf" hidden>
+  <h1>We couldn't find that page</h1>
+  <p>It may have moved when we updated the site. Try the <a href="{{ '/' | relative_url }}">home page</a> or the <a href="{{ site.mc }}/login">member login</a>.</p>
+</div></section>
+<script>
+/* Pages not on this site are sent to the same address on MemberClicks. */
+(function () {
+  var base = "{{ site.baseurl }}", path = location.pathname;
+  if (base && path.indexOf(base) === 0) path = path.slice(base.length) || "/";
+  path = path.replace(/\/+$/, "") || "/";
+  var last = 0, now = Date.now(), key = "trma404:" + path;
+  try { last = +sessionStorage.getItem(key) || 0; sessionStorage.setItem(key, now); } catch (e) {}
+  /* Loop guard: if MemberClicks sends the visitor straight back, show the message instead */
+  if (path === "/" || now - last < 15000) { document.getElementById("nf").hidden = false; return; }
+  location.replace("{{ site.mc }}" + path + location.search + location.hash);
+})();
+</script>

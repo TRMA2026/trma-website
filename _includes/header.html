@@ -1,0 +1,31 @@
+<header class="site-header">
+  <div class="wrap header-row">
+    <a class="brand" href="{{ '/' | relative_url }}">
+      <span class="brand-mark">{{ site.short_name }}</span>
+      <span class="brand-name">{{ site.full_name }}</span>
+    </a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav id="site-nav" class="site-nav" aria-label="Main">
+      <ul class="nav-list">
+        {% for item in site.data.nav %}
+        <li class="nav-item{% if item.children %} has-menu{% endif %}">
+          {% if item.children %}
+          <button class="nav-link" aria-expanded="false">{{ item.title }}</button>
+          <ul class="submenu">
+            {% for child in item.children %}
+            <li><a href="{% if child.url %}{{ child.url | relative_url }}{% elsif child.mc %}{{ site.mc }}{{ child.mc }}{% else %}{{ child.href }}{% endif %}">{{ child.title }}</a></li>
+            {% endfor %}
+          </ul>
+          {% else %}
+          <a class="nav-link" href="{% if item.url %}{{ item.url | relative_url }}{% elsif item.mc %}{{ site.mc }}{{ item.mc }}{% else %}{{ item.href }}{% endif %}">{{ item.title }}</a>
+          {% endif %}
+        </li>
+        {% endfor %}
+      </ul>
+      <div class="nav-actions">
+        <a class="nav-link" href="{{ site.mc }}/login">Log in</a>
+        <a class="btn" href="{{ '/membership-application' | relative_url }}">Join</a>
+      </div>
+    </nav>
+  </div>
+</header>

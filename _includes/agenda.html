@@ -1,0 +1,36 @@
+{% assign ag = include.data %}
+<p class="note">{{ ag.note }}</p>
+{% for day in ag.days %}
+<section class="day" id="{{ day.id }}">
+  <h2>{{ day.date }}</h2>
+  {% for s in day.slots %}
+  <div class="slot{% if s.break %} slot-break{% endif %}">
+    <div class="slot-time">{{ s.time }}{% if s.end %}<span>to {{ s.end }}</span>{% endif %}</div>
+    <div>
+      {% if s.title %}<h3>{{ s.title }}</h3>{% endif %}
+      {% if s.type %}<p class="slot-type">{{ s.type }}</p>{% endif %}
+      {% if s.who %}{% for w in s.who %}<p>{{ w }}</p>{% endfor %}{% endif %}
+      {% if s.detail %}<p>{{ s.detail }}</p>{% endif %}
+      {% if s.sponsor %}<p>Sponsored by {{ s.sponsor }}</p>{% endif %}
+      {% if s.tracks %}
+      <div class="tracks">
+        {% for t in s.tracks %}
+        <div class="track">
+          <p class="track-label">{{ t.label }}</p>
+          {% for x in t.sessions %}
+          <div class="track-item">
+            <h3>{{ x.title }}</h3>
+            {% if x.time %}<p>{{ x.time }}</p>{% endif %}
+            {% if x.who %}{% for w in x.who %}<p>{{ w }}</p>{% endfor %}{% endif %}
+            {% if x.detail %}<p>{{ x.detail }}</p>{% endif %}
+          </div>
+          {% endfor %}
+        </div>
+        {% endfor %}
+      </div>
+      {% endif %}
+    </div>
+  </div>
+  {% endfor %}
+</section>
+{% endfor %}

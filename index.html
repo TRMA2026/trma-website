@@ -1,0 +1,120 @@
+---
+layout: default
+---
+{% assign austin = '/austin-tx-spring-2027-conference' | relative_url %}
+{% assign join = '/membership-application' | relative_url %}
+<section class="hero">
+  <div class="wrap">
+    <h1>When the bill goes out every month, so does the risk.</h1>
+    <div class="hero-row">
+      <p class="lead">{{ site.short_name }}, {{ site.full_name }}, brings together credit, fraud and collections leaders from companies that bill customers on recurring accounts.</p>
+      <div class="btn-row">
+        <a class="btn btn-light" href="{{ join }}">Become a member</a>
+        <a class="btn btn-outline" href="{{ austin }}">See the Austin conference</a>
+      </div>
+    </div>
+    <figure class="year">
+      <ol class="year-strip" aria-hidden="true">
+        <li>Jan</li><li>Feb</li><li>Mar</li><li>Apr</li><li>May</li><li>Jun</li><li>Jul</li><li class="missed">Aug</li><li class="missed">Sep</li><li>Oct</li><li>Nov</li><li>Dec</li>
+      </ol>
+      <figcaption>One customer, twelve bills, two missed. What you do in August decides whether there is an October.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="section" id="industries">
+  <div class="wrap">
+    <h2>Different services, same account problem</h2>
+    <p class="lead">TRMA began in telecom in 1997. The work looks familiar anywhere a customer gets service first and a bill every month. Pick an industry to compare.</p>
+    <div class="picker">
+      <div class="picker-tabs" role="tablist" aria-label="Industry">
+        {% for i in site.data.industries.list %}
+        <button role="tab" id="tab-{{ i.id }}" aria-controls="panel-{{ i.id }}" aria-selected="{% if forloop.first %}true{% else %}false{% endif %}">{{ i.name }}</button>
+        {% endfor %}
+      </div>
+      {% for i in site.data.industries.list %}
+      <div class="picker-panel" role="tabpanel" id="panel-{{ i.id }}" aria-labelledby="tab-{{ i.id }}">
+        <h3 class="picker-name">{{ i.name }}</h3>
+        <dl class="stages">
+          {% for s in i.steps %}
+          <div><dt>{{ site.data.industries.stages[forloop.index0] }}</dt><dd>{{ s }}</dd></div>
+          {% endfor %}
+        </dl>
+      </div>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="section tint">
+  <div class="wrap split">
+    <div>
+      <h2>Credit City Limits: Austin, February 23–24</h2>
+      <p>Two days of education, peer roundtables and evening networking for credit, collections and risk professionals.</p>
+      <dl class="facts">
+        <div><dt>When</dt><dd>Tuesday and Wednesday, February 23–24, 2027</dd></div>
+        <div><dt>Where</dt><dd>Cambria Hotel Austin Downtown</dd></div>
+        <div><dt>Rates</dt><dd>Voting Members $529, Business Affiliates $599</dd></div>
+      </dl>
+      <div class="btn-row">
+        <a class="btn" href="{{ site.mc }}/2027springconferencereg">Register for Austin</a>
+        <a class="btn btn-line" href="{{ '/2027-spring-conference-agenda' | relative_url }}">View the agenda</a>
+      </div>
+    </div>
+    <a class="banner" href="{{ austin }}"><img src="{{ site.assets }}/2027Spring-Austin/raineystreet.jpg" alt="Rainey Street in Austin at night, near the conference hotel" width="800" height="560" loading="lazy"></a>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <h2>What members use TRMA for</h2>
+    <div class="uses">
+      <div>
+        <h3>Checking their numbers</h3>
+        <p>Submit monthly write-off data and see how you compare. Results are aggregate only, and reports go out once at least eight companies take part.</p>
+        <p><a href="{{ site.mc }}/benchmarking">About benchmarking</a></p>
+      </div>
+      <div>
+        <h3>Calling someone who has been there</h3>
+        <p>Spring and fall conferences, roundtables and seven working committees put you in touch with people who run the same kind of portfolio.</p>
+        <p><a href="{{ '/benefits' | relative_url }}">See member benefits</a></p>
+      </div>
+      <div>
+        <h3>Keeping up with the rules</h3>
+        <p>Regulatory updates, webinars and an on-demand library. New in the library: preparing for the NYC DCWP debt collection rules.</p>
+        <p><a href="{{ site.mc }}/library?servId=10140">Watch the recording</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section navy">
+  <div class="wrap">
+    <blockquote class="quote-main">
+      <p>We find value in the benchmarking data and the in-person conferences. TRMA is a great organization to help risk management professionals stay on top of the ever changing nature of the issues we are expected to handle every day.</p>
+      <footer>John Stevenson, UScellular</footer>
+    </blockquote>
+    <blockquote class="quote-second">
+      <p>The conversations and perspectives shared throughout the conference were insightful and energizing.</p>
+      <footer>David Dean, Vice President Finance &amp; Risk Solutions, Dun &amp; Bradstreet</footer>
+    </blockquote>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap split split-top">
+    <div>
+      <h2>What happened in Denver</h2>
+      <p>The 2026 Fall Conference ran twelve education sessions on fraud prevention, AI in risk management, B2B credit and collections strategy. Tracy LaTourrette, "JackieO," opened day two with a talk on performing under pressure.</p>
+      <div class="btn-row">
+        <a class="btn btn-line" href="{{ site.assets }}/2026-Fall-Confernce/TRMA_2026_Denver_Conference_Recap.pdf">Read the recap (PDF)</a>
+      </div>
+    </div>
+    <div class="photos">
+      <img src="{{ site.assets }}/2026-Fall-Confernce/trma26-edu-1.jpg" alt="Attendees listening during an education session in Denver" width="800" height="500" loading="lazy">
+      <img src="{{ site.assets }}/2026-Fall-Confernce/trma26-edu-3.jpg" alt="Attendees standing during an interactive session in Denver" width="800" height="500" loading="lazy">
+    </div>
+  </div>
+</section>
+
+{% include join.html %}
