@@ -25,6 +25,6 @@
   </div>
   <div class="wrap footer-base">
     <p>© {{ 'now' | date: '%Y' }} {{ site.legal_name }}{% if site.dba_filed %} {{ site.short_name }}, {{ site.full_name }}, is an assumed name of {{ site.legal_name }}{% endif %}</p>
-    <p><a href="{{ '/privacy-policy' | relative_url }}">Privacy policy</a></p>
+    <p>{% if site.clarity_id and site.clarity_id != "" %}We use Microsoft Clarity to see how visitors use this site. By using the site, you agree that we and Microsoft can collect and use this data. {% endif %}<a href="{{ '/privacy-policy' | relative_url }}">Privacy policy</a></p>
   </div>
 </footer>
