@@ -8,8 +8,8 @@ org_data: true
 <section class="hero">
   <div class="hero-grid">
     <div class="hero-text">
-      <h1>When the bill goes out every month, so does the risk.</h1>
-      <p class="lead">{{ site.short_name }}, {{ site.full_name }}, brings together credit, fraud and collections leaders from companies that bill customers on recurring accounts.</p>
+      <div class="heads">{% for h in site.data.headlines %}<p{% if forloop.first %} class="on"{% endif %}>{{ h }}</p>{% endfor %}</div>
+      <h1 class="lead">{{ site.short_name }}, {{ site.full_name }}, brings together credit, fraud and collections leaders from companies that bill customers on recurring accounts.</h1>
       <div class="btn-row">
         <a class="btn btn-gold" href="{{ join }}">Become a member</a>
         <a class="btn btn-outline" href="{{ austin }}">See the Austin conference</a>

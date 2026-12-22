@@ -9,6 +9,7 @@ Open `_config.yml` and edit `short_name`, `full_name` and `tagline`. Every page 
 | To change | Edit |
 |---|---|
 | Menu | `_data/nav.yml` |
+| Rotating headlines on the home page | `_data/headlines.yml` |
 | Industries on the home page | `_data/industries.yml` |
 | Austin agenda | `_data/agenda_2027_spring.yml` |
 | Slideshow, home and Past Conferences | add images to a folder named City-Year in `assets/img/conferences/`, such as `Atlanta-2025` |

@@ -31,6 +31,14 @@
       slides[i] = slides[j]; slides[j] = t;
     }
     var at = 0, hover = false;
+    // Home page headlines change along with the photos
+    var hero = box.closest('.hero'), heads = hero ? all('.heads p', hero) : [], head = 0;
+    function turn(d) {
+      if (heads.length < 2) return;
+      heads[head].classList.remove('on');
+      head = (head + d + heads.length) % heads.length;
+      heads[head].classList.add('on');
+    }
     var paused = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     var pauseBtn = box.querySelector('[data-pause]');
     function load(n) { var im = slides[(n + slides.length) % slides.length].querySelector('img'); im.loading = 'eager'; }
@@ -46,10 +54,12 @@
     }
     pauseBtn.addEventListener('click', function () { paused = !paused; mark(); });
     all('[data-go]', box).forEach(function (b) {
-      b.addEventListener('click', function () { show(at + Number(b.dataset.go)); paused = true; mark(); });
+      b.addEventListener('click', function () { show(at + Number(b.dataset.go)); turn(Number(b.dataset.go)); paused = true; mark(); });
     });
-    box.addEventListener('mouseenter', function () { hover = true; });
-    box.addEventListener('mouseleave', function () { hover = false; });
+    [box].concat(all('.heads', hero || box)).forEach(function (el) {
+      el.addEventListener('mouseenter', function () { hover = true; });
+      el.addEventListener('mouseleave', function () { hover = false; });
+    });
     // Skip a photo that fails to load
     slides.forEach(function (s) {
       s.querySelector('img').addEventListener('error', function () {
@@ -60,7 +70,7 @@
       });
     });
     load(1); mark(); box.classList.add('ready');
-    setInterval(function () { if (!paused && !hover && !document.hidden) show(at + 1); }, 5000);
+    setInterval(function () { if (!paused && !hover && !document.hidden) { show(at + 1); turn(1); } }, 6000);
   });
   // Industry picker (without JavaScript every industry simply shows in full)
   var picker = document.querySelector('.picker');
