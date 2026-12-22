@@ -143,6 +143,8 @@ a[href^="tel:"] { white-space: nowrap; }
 .names { display: flex; flex-wrap: wrap; gap: 8px 28px; list-style: none; padding: 0; margin: 24px 0 0; max-width: none; color: var(--navy); font-weight: 600; }
 .names li { margin: 0; }
 .names-big { gap: 10px 36px; font-size: clamp(1.3rem, 2.5vw, 1.9rem); font-weight: 750; font-stretch: 110%; letter-spacing: -.02em; line-height: 1.25; }
+/* Voting Member names alternate navy, blue, navy, blue */
+.names-big li:nth-child(even) { color: var(--blue); }
 .after { margin-top: 32px; }
 .people { display: grid; grid-template-columns: repeat(4, 1fr); gap: 44px 28px; list-style: none; padding: 0; margin: 0; max-width: none; }
 .people li { margin: 0; } .people img, .initials { width: 100%; aspect-ratio: 1; object-fit: cover; object-position: center 15%; background: var(--tint); margin-bottom: 16px; border-bottom: 5px solid var(--blue); }
