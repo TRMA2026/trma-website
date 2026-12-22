@@ -25,8 +25,8 @@
   all('.slides').forEach(function (box) {
     var stage = box.querySelector('.slides-stage'), slides = all('.slide', stage);
     if (slides.length < 2) return;
-    // Keep the first photo first, mix the rest so events alternate
-    for (var i = slides.length - 1; i > 1; i--) {
+    // Home page photos keep the order in home_photos.yml. Elsewhere the first stays first and the rest mix.
+    for (var i = box.closest('.hero') ? 0 : slides.length - 1; i > 1; i--) {
       var j = 1 + Math.floor(Math.random() * i), t = slides[i];
       slides[i] = slides[j]; slides[j] = t;
     }

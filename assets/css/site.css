@@ -180,7 +180,7 @@ summary { cursor: pointer; font-weight: 650; color: var(--blue-dark); }
 .steps li { counter-increment: s; margin: 0; } .steps li::before { content: counter(s); display: grid; place-items: center; width: 52px; height: 52px; margin-bottom: 16px; background: var(--gold); color: var(--navy); font-size: 1.6rem; font-weight: 800; }
 .alert-box { background: var(--navy); color: #dbe6f0; padding: 36px; border-top: 6px solid var(--gold); } .alert-box h2 { color: #fff; }
 .uses.uses-photo > div { border: 0; padding: 0; } .uses-photo img { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; margin-bottom: 20px; border-bottom: 6px solid var(--gold); }
-.quotes { background-size: cover; background-position: center; color: #dbe6f0; }
+.quotes { background-size: cover; background-position: center 8%; color: #dbe6f0; }
 .gold { background: var(--gold); } .gold p { color: var(--navy); }
 
 .uses { display: grid; grid-template-columns: repeat(3, 1fr); gap: 48px; margin-top: 32px; }

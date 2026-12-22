@@ -1,15 +1,19 @@
-{% assign local = site.static_files | where_exp: "f", "f.path contains '/assets/img/conferences/'" | sort: "path" | reverse %}
+{% assign local = site.static_files | where_exp: "f", "f.path contains '/assets/img/conferences/'" | sort: "path" %}
 {% if include.archive %}{% assign older = site.static_files | where_exp: "f", "f.path contains '/assets/img/archive/'" | sort: "path" %}{% assign local = local | concat: older %}{% endif %}
 <div class="slides" role="group" aria-roledescription="slideshow" aria-label="Photos from past conferences">
   <div class="slides-stage">
-    {% for f in local %}
+    {% if include.home %}{% for h in site.data.home_photos %}
+    {% assign hp = h | split: "/" %}{% assign event = hp[1] | replace: "-", " " %}
+    <figure class="slide{% if forloop.first %} on{% endif %}"><img src="{{ '/assets/img/' | append: h | relative_url }}" alt="Members at the {{ event }} conference"{% unless forloop.first %} loading="lazy"{% endunless %}><figcaption>{{ event }}</figcaption></figure>
+    {% endfor %}{% else %}
+    {% assign started = false %}{% for f in local %}{% unless site.data.hidden_photos contains f.path %}
     {% assign parts = f.path | split: "/" %}
     {% assign event = parts[4] | replace: "-", " " %}
-    <figure class="slide{% if forloop.first %} on{% endif %}"><img src="{{ f.path | relative_url }}" alt="Members at the {{ event }} conference"{% unless forloop.first %} loading="lazy"{% endunless %}><figcaption>{{ event }}</figcaption></figure>
-    {% endfor %}
+    <figure class="slide{% unless started %} on{% endunless %}"><img src="{{ f.path | relative_url }}" alt="Members at the {{ event }} conference"{% if started %} loading="lazy"{% endif %}><figcaption>{{ event }}</figcaption></figure>
+    {% assign started = true %}{% endunless %}{% endfor %}
     {% for p in site.data.photos %}
     <figure class="slide"><img src="{{ site.assets }}/{{ p.src }}" alt="Members at the {{ p.event }} conference" loading="lazy"><figcaption>{{ p.event }}</figcaption></figure>
-    {% endfor %}
+    {% endfor %}{% endif %}
   </div>
   <div class="slides-controls">
     <button type="button" data-go="-1" aria-label="Previous photo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg></button>
