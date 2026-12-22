@@ -1,0 +1,9 @@
+---
+layout: null
+---
+# Open to all search engines and AI search tools (Google, Bing, ChatGPT and others).
+# Before launch, "draft: true" in _config.yml keeps pages out of search instead.
+User-agent: *
+Allow: /
+
+Sitemap: {{ '/sitemap.xml' | absolute_url }}

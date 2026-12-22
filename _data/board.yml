@@ -8,7 +8,7 @@
 - { name: Leslie Lagan, role: Director, title: "Sr Director, Fraud", org: T-Mobile, photo: images/BODprofilephotos/Leslie%20color%20002.jpg }
 - { name: Carla McGaha, role: Director, title: Sr Director Credit & Collections, org: DirecTV, photo: images/BODprofilephotos/Carla%20M.jpg }
 - { name: Sarah Peleshok, role: Director, title: "Manager, Agency Performance & Relations", org: Rogers Communications (TRMA Canada), photo: images/BODprofilephotos/Sarah%20Peleshok.png }
-- { name: Julio Perdomo, role: Director, title: Credit Supplier Relationship Manager, photo: images/BODprofilephotos/JulioPerdomo.jpg }
+- { name: Julio Perdomo, role: Director, title: Credit Supplier Relationship Manager, org: "AT&T", photo: images/BODprofilephotos/JulioPerdomo.jpg }
 - { name: Ryan Spillman, role: Director, title: Independent Advisor, photo: images/BODprofilephotos/RyanSpillman.jpg }
 # Liaison to the Board (not a director). Shown in its own section below the directors.
-- { name: "Gordon C. Beck, III", role: Business Affiliate Liaison, liaison: true, title: Executive Vice President, org: Valor Intelligent Processing, photo: images/BODprofilephotos/GordonBeckIII.png }
+- { name: "Gordon C. Beck, III", role: Business Affiliate Advisory Board Liaison, liaison: true, title: Executive Vice President, org: Valor Intelligent Processing, photo: images/BODprofilephotos/GordonBeckIII.png }

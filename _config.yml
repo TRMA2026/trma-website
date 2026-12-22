@@ -10,6 +10,9 @@ tagline: Credit. Fraud. Collections.
 # the old full name in the picture is cropped off. Delete this line to use plain text.
 logo: site/logo.png
 legal_name: "Telecommunications Risk Management Association, Inc."
+# The name most of the web knows TRMA by. Visitors don't see this line; search
+# engines read it, so results for the old name still lead here.
+former_name: Telecommunications Risk Management Association
 description: >-
   TRMA brings together credit, fraud and collections leaders from companies
   that bill customers on recurring accounts. Founded in 1997.
@@ -37,6 +40,13 @@ events_email: tclark@trmanet.org
 phone: 972-536-0400
 address: 751 Plaza Blvd., Coppell, TX 75019
 linkedin: https://www.linkedin.com/company/trma/
+
+# SEARCH TOOLS. After launch, paste the code each tool gives you between the quotes.
+google_verification: ""
+bing_verification: ""
+
+# Picture shown when a page is shared on LinkedIn, Teams, email and so on
+share_image: /assets/img/share.jpg
 
 exclude:
   - README.md

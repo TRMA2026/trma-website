@@ -1,0 +1,69 @@
+{% comment %} Titles, sharing previews and search-engine data. Each page sets its own title, seo_title and description at the top of its file. {% endcomment %}
+{% assign t = page.seo_title | default: page.title %}
+{% if t %}{% assign t = t | append: " | " | append: site.short_name %}{% else %}{% assign t = site.short_name | append: " | " | append: site.full_name %}{% endif %}
+{% assign d = page.description | default: site.description | strip %}
+{% assign img = page.og_image | default: site.share_image | absolute_url %}
+{% assign home = '/' | absolute_url %}
+<title>{{ t | escape }}</title>
+<meta name="description" content="{{ d | escape }}">
+{% if site.draft %}<meta name="robots" content="noindex, nofollow">{% endif %}
+{% unless page.sitemap == false %}<link rel="canonical" href="{{ page.url | absolute_url }}">
+<meta property="og:url" content="{{ page.url | absolute_url }}">{% endunless %}
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="{{ site.short_name }}, {{ site.full_name }}">
+<meta property="og:title" content="{{ t | escape }}">
+<meta property="og:description" content="{{ d | escape }}">
+<meta property="og:image" content="{{ img }}">
+<meta name="twitter:card" content="summary_large_image">
+{% if site.google_verification != "" %}<meta name="google-site-verification" content="{{ site.google_verification }}">{% endif %}
+{% if site.bing_verification != "" %}<meta name="msvalidate.01" content="{{ site.bing_verification }}">{% endif %}
+{% if page.org_data %}{% assign addr = site.address | split: ", " %}{% assign sz = addr[2] | split: " " %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": {{ home | append: "#org" | jsonify }},
+      "name": {{ site.full_name | jsonify }},
+      "alternateName": [{{ site.short_name | jsonify }}, {{ site.former_name | jsonify }}],
+      "legalName": {{ site.legal_name | jsonify }},
+      "description": {{ site.description | strip | jsonify }},
+      "url": {{ home | jsonify }},
+      "logo": {{ '/assets/img/icon-512.png' | absolute_url | jsonify }},
+      "foundingDate": "1997",
+      "email": {{ site.contact_email | jsonify }},
+      "telephone": {{ site.phone | prepend: "+1-" | jsonify }},
+      "address": { "@type": "PostalAddress", "streetAddress": {{ addr[0] | jsonify }}, "addressLocality": {{ addr[1] | jsonify }}, "addressRegion": {{ sz[0] | jsonify }}, "postalCode": {{ sz[1] | jsonify }}, "addressCountry": "US" },
+      "sameAs": [{{ site.linkedin | jsonify }}]
+    },
+    {
+      "@type": "WebSite",
+      "@id": {{ home | append: "#site" | jsonify }},
+      "url": {{ home | jsonify }},
+      "name": {{ site.short_name | jsonify }},
+      "alternateName": [{{ site.full_name | jsonify }}, {{ site.former_name | jsonify }}],
+      "publisher": { "@id": {{ home | append: "#org" | jsonify }} }
+    }
+  ]
+}
+</script>{% endif %}
+{% if page.event %}{% assign e = page.event %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BusinessEvent",
+  "name": {{ e.name | jsonify }},
+  "description": {{ d | jsonify }},
+  "url": {{ page.url | absolute_url | jsonify }},
+  "image": [{{ img | jsonify }}],
+  "startDate": {{ e.start | jsonify }},
+  "endDate": {{ e.end | jsonify }},
+  "eventStatus": "https://schema.org/EventScheduled",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "location": { "@type": "Place", "name": {{ e.venue | jsonify }}, "address": { "@type": "PostalAddress", "streetAddress": {{ e.street | jsonify }}, "addressLocality": {{ e.city | jsonify }}, "addressRegion": {{ e.state | jsonify }}, "postalCode": {{ e.zip | jsonify }}, "addressCountry": "US" } },
+  "organizer": { "@type": "Organization", "name": {{ site.full_name | jsonify }}, "url": {{ home | jsonify }} },
+  "offers": [{% for r in e.rates %}{ "@type": "Offer", "name": {{ r.name | jsonify }}, "price": {{ r.price | jsonify }}, "priceCurrency": "USD", "availability": "https://schema.org/InStock", "url": {{ site.mc | append: e.register | jsonify }} }{% unless forloop.last %}, {% endunless %}{% endfor %}],
+  "performer": [{% for s in site.data.speakers %}{ "@type": "Person", "name": {{ s.name | jsonify }}, "affiliation": { "@type": "Organization", "name": {{ s.org | jsonify }} } }{% unless forloop.last %}, {% endunless %}{% endfor %}]
+}
+</script>{% endif %}

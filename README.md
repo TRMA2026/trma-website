@@ -28,9 +28,12 @@ Open `_config.yml` and edit `short_name`, `full_name` and `tagline`. Every page 
 
 The repo and preview are public. While `draft: true`, the site shows a "Draft" bar and asks search engines not to list it, but anyone with the link can open it.
 
+## Search engines
+Each page's `seo_title` and `description` (top of its file) are what Google shows. `sitemap.xml` and `robots.txt` build themselves. When the next conference replaces Austin, update the `event:` lines at the top of its page.
 ## Launch day
 1. `_config.yml`: set `draft: false`, `url: "https://www.trmanet.org"`, `baseurl: ""`. Set `dba_filed: true` only if the assumed name is filed.
 2. MemberClicks must first switch its primary domain to trma.memberclicks.net, or forwarded pages will loop.
 3. Settings > Pages > Custom domain: `www.trmanet.org`.
 4. At Network Solutions, point the `www` CNAME to `trma2026.github.io`, and the root A records to 185.199.108.153, 185.199.109.153, 185.199.110.153 and 185.199.111.153. Leave MX and TXT records alone, since they run email.
 5. Turn on Enforce HTTPS once it is offered.
+6. Add the site to Google Search Console and Bing Webmaster Tools, paste their codes into `_config.yml`, and submit `https://www.trmanet.org/sitemap.xml` to both.
