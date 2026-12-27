@@ -2,10 +2,10 @@
 # Each company: file = logo in assets/img/members/   OR   logo = logo in MemberClicks assets
 #              dark: true = the logo is white, so show it on navy.  No logo? The name shows instead.
 voting:
-  - { name: "AT&T" }
+  - { name: "AT&T", file: att.svg }
   - { name: "Cable One", file: cable-one.webp }
   - { name: "Charter Communications (Spectrum)", file: spectrum.webp }
-  - { name: "Comcast Cable Communications", short: "Comcast" }
+  - { name: "Comcast Cable Communications", short: "Comcast", file: comcast.svg }
   - { name: "DirecTV", file: directv.webp }
   - { name: "DISH Network", file: dish.webp }
   - { name: "Mediacom Communications Corporation", file: mediacom.webp }
@@ -13,7 +13,7 @@ voting:
   - { name: "SHENTEL", file: shentel.webp }
   - { name: "T-Mobile", file: t-mobile.webp }
   - { name: "TRMA Canada", file: trma-canada.webp }
-  - { name: "Verizon" }
+  - { name: "Verizon", file: verizon.webp }
 affiliates:
   - { name: "ACI Worldwide", logo: "2026-Fall-Confernce/ACIWorldwide.png" }
   - { name: "Bectran", logo: "2026-Fall-Confernce/bectran%20logo.png" }
