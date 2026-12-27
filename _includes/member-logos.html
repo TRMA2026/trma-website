@@ -1,0 +1,6 @@
+{% comment %} Logo wall. list = site.data.members.voting or .affiliates; style = "big" or "small" (home page, no captions). {% endcomment %}
+<ul class="member-logos{% if include.style %} wall-{{ include.style }}{% endif %}">
+  {% for m in include.list %}
+  <li><div class="tile{% if m.dark %} tile-dark{% endif %}">{% if m.file %}<img src="{{ '/assets/img/members/' | append: m.file | relative_url }}" alt="{{ m.name }}" loading="lazy">{% elsif m.logo %}<img src="{{ site.assets }}/{{ m.logo }}" alt="{{ m.name }}" loading="lazy">{% else %}<strong>{{ m.short | default: m.name }}</strong>{% endif %}</div>{% unless include.style %}<span aria-hidden="true">{{ m.name }}</span>{% endunless %}</li>
+  {% endfor %}
+</ul>

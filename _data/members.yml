@@ -1,7 +1,19 @@
 # Member companies. Add or remove a line; the site updates itself.
-# Affiliates:  file = logo in assets/img/members/   OR   logo = logo in MemberClicks assets
-#              dark: true = the logo is white, so show it on navy.  No logo? Just give the name.
-voting: ["AT&T", Cable One, Charter Communications (Spectrum), Comcast Cable Communications, DirecTV, DISH Network, Mediacom Communications Corporation, Optimum, SHENTEL, T-Mobile, TRMA Canada, Verizon]
+# Each company: file = logo in assets/img/members/   OR   logo = logo in MemberClicks assets
+#              dark: true = the logo is white, so show it on navy.  No logo? The name shows instead.
+voting:
+  - { name: "AT&T" }
+  - { name: "Cable One", file: cable-one.webp }
+  - { name: "Charter Communications (Spectrum)", file: spectrum.webp }
+  - { name: "Comcast Cable Communications", short: "Comcast" }
+  - { name: "DirecTV", file: directv.webp }
+  - { name: "DISH Network", file: dish.webp }
+  - { name: "Mediacom Communications Corporation", file: mediacom.webp }
+  - { name: "Optimum", file: optimum.webp }
+  - { name: "SHENTEL", file: shentel.webp }
+  - { name: "T-Mobile", file: t-mobile.webp }
+  - { name: "TRMA Canada", file: trma-canada.webp }
+  - { name: "Verizon" }
 affiliates:
   - { name: "ACI Worldwide", logo: "2026-Fall-Confernce/ACIWorldwide.png" }
   - { name: "Bectran", logo: "2026-Fall-Confernce/bectran%20logo.png" }

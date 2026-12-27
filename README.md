@@ -17,7 +17,7 @@ Open `_config.yml` and edit `short_name`, `full_name` and `tagline`. Every page 
 | Slideshow, Past Conferences | add images to a folder named City-Year in `assets/img/conferences/`, such as `Atlanta-2025` |
 | "Since 1997" photos | add to `assets/img/early-years/`, named Year-City, such as `1999-Toronto.jpg` |
 | Board of Directors | `_data/board.yml` |
-| Member companies | `_data/members.yml` |
+| Member companies and logos | `_data/members.yml`. Logo files go in `assets/img/members/`. A company with no logo shows its name. |
 | Committees | `_data/committees.yml` |
 | Austin speakers | `_data/speakers.yml` |
 | Sponsors | `_data/sponsors.yml` |

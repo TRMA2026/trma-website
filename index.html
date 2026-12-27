@@ -105,8 +105,10 @@ org_data: true
 <section class="section tint">
   <div class="wrap">
     <h2>You'd be in good company</h2>
-    <ul class="names names-big">{% for m in site.data.members.voting %}<li>{{ m }}</li>{% endfor %}</ul>
-    <p class="after"><a href="{{ '/current-members' | relative_url }}">See all members and Business Affiliates</a></p>
+    <h3>Voting Members</h3>
+    {% include member-logos.html list=site.data.members.voting style="big" %}
+    <h3 class="after">Business Affiliates</h3>
+    {% include member-logos.html list=site.data.members.affiliates style="small" %}
   </div>
 </section>
 
