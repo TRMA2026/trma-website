@@ -1,7 +1,7 @@
 # Member companies. Add or remove a line; the site updates itself.
 # Affiliates:  file = logo in assets/img/members/   OR   logo = logo in MemberClicks assets
 #              dark: true = the logo is white, so show it on navy.  No logo? Just give the name.
-voting: ["AT&T", Cable One, Charter Communications (Spectrum), Comcast Cable Communications, DirecTV, DISH Network, Frontier Communications, Mediacom Communications Corporation, Optimum, SHENTEL, T-Mobile, TRMA Canada, Verizon]
+voting: ["AT&T", Cable One, Charter Communications (Spectrum), Comcast Cable Communications, DirecTV, DISH Network, Mediacom Communications Corporation, Optimum, SHENTEL, T-Mobile, TRMA Canada, Verizon]
 affiliates:
   - { name: "ACI Worldwide", logo: "2026-Fall-Confernce/ACIWorldwide.png" }
   - { name: "Bectran", logo: "2026-Fall-Confernce/bectran%20logo.png" }
